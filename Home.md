@@ -5,4 +5,25 @@ The below information is not official and has been tested on a trial and error b
 
 ***
 
-*[MQTT](MQTT)
+* [MQTT](MQTT)
+* [WIFI] (WIFI)
+* [LOG](LOG)
+* [PWM](PWM)
+* [SD](SD)
+* [STM32](STM32)
+* [SYSTEM](SYSTEM)
+* [TIMER](TIMER)
+* [ARTNET](ARTNET)
+* [BLUETOOTH](BLUETOOTH)
+* [OSC](OSC)
+* [ANIM](ANIM)
+* [DMX](DMX)
+* [LEDSTRIP](LEDSTRIP)
+* [LIGHT](LIGHT)
+* [MODS](MODS)
+* [MODULATOR](MODULATOR)
+* [SAMPLERJPEG](SAMPLERJPEG)
+* [MCP](MCP)
+* [POWER](POWER)
+* [REMOTE](REMOTE)
+
