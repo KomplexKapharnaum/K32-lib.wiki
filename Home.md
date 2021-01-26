@@ -6,7 +6,7 @@ The below information is not official and has been tested on a trial and error b
 ***
 
 * [MQTT](MQTT)
-* [WIFI] (WIFI)
+* [WIFI](WIFI)
 * [LOG](LOG)
 * [PWM](PWM)
 * [SD](SD)
